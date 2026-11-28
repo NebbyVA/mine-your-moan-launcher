@@ -1,1 +1,1 @@
-# mine-your-moan-launcher
+# Mine Your Moan Launcher
